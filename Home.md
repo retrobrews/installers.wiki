@@ -6,7 +6,7 @@ The aim of this project is to make an auto installer scripts for the free (legal
 Firstly I've tried to create a script for fetching and unpacking ROMs one by one from several sources. The ROMs of the games are/were spread around the internet on various sites and in various archives (zip, rar, 7z,..). Some blocked by captcha and some, known by name, had also dead links :(
 It unsuccessfully ended with so many fails and really...really... long (non working) script.
 
-Then I decided to create this project - a place with all the freeware ROMs, screenshots and details about the games in txt format - all in one - together - in one nice collection - from which the installation will run smoothly an quickly.
+Then I decided to create this project - a place with all the freeware ROMs, screenshots and details about the games in txt format - all in one - together - in one nice collection - from which the installation will run smoothly and quickly.
 
 
 # ROMS
