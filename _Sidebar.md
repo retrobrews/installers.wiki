@@ -1,6 +1,7 @@
-[Homebrew ColecoVision North games collection](https://github.com/retrobrews/colecovision-games)<br />
-[Homebrew Game Boy Advance games collection](https://github.com/retrobrews/gba-games)<br />
-[Homebrew Game Boy Color games collection ](https://github.com/retrobrews/gbc-games)<br />
-[Homebrew Nintendo Entertainment System games collection](https://github.com/retrobrews/nes-games)<br />
-[Homebrew Super Nintendo Entertainment System games collection](https://github.com/retrobrews/snes-games)<br />
-[Homebrew Sega Master System games collection](https://github.com/retrobrews/sms-games)<br />
+**Homebrew games collection:**<br /><br />
+[ColecoVision North games](https://github.com/retrobrews/colecovision-games)<br />
+[Game Boy Advance games](https://github.com/retrobrews/gba-games)<br />
+[Game Boy Color games](https://github.com/retrobrews/gbc-games)<br />
+[Nintendo Entertainment System games](https://github.com/retrobrews/nes-games)<br />
+[Super Nintendo Entertainment System games](https://github.com/retrobrews/snes-games)<br />
+[Sega Master System games](https://github.com/retrobrews/sms-games)<br />
