@@ -17,7 +17,7 @@ If you see any of those games listed here as illegal (should not be the case, bu
 
 
 # LEGAL
-You are allowed to download the ROMs/archives, but you may not be allowed to sell them!!! All the games are the property of it's developers/owners. See attached txt file named equally for details/licence on particular game.
+You are allowed to download the ROMs/archives, but you may not be allowed to sell them!!! All the games are the property of it's developers/owners. See attached txt file named equally for details/licence on particular game, or contact the owner directly.
 
 I've tried to contact all the developers to get the approval for storing the ROM(s) as a part of this project, but was not successful on 100%... So if you are a developer/owner of any listed game and you don't want to see it here (listed as a part of this project) for any reasons, please let me know immediately and I will remove it!
 
