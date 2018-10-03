@@ -27,9 +27,4 @@ If you like to contribute to this project and you will find some nice retro game
 You can also help by testing the scripts/games and write a review/rating. Currently all the ratings in gamelists are 0.
 
 
-# CONTACT:
-retrobrews AT gmail DOT com
-
-
-
 Thanks!
