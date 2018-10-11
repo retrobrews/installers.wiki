@@ -1,2 +1,2 @@
 ## CONTACT:
-retrobrews AT gmail DOT com
+retrobrews {CAT} gmail {DOG} com
