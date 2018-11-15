@@ -1,4 +1,4 @@
-**Homebrew games collection:**<br /><br />
+**Homebrew games collections:**<br /><br />
 [Atari 2600](https://github.com/retrobrews/atari2600-games)<br />
 [Commodore 64](https://github.com/retrobrews/c64-games)<br />
 [ColecoVision](https://github.com/retrobrews/colecovision-games)<br />
