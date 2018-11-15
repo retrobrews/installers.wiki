@@ -21,6 +21,9 @@ You are allowed to download the ROMs/archives, but you may not be allowed to sel
 
 I've tried to contact all the developers to get the approval for storing the ROM(s) as a part of this project, but was not successful on 100%... So if you are a developer/owner of any listed game and you don't want to see it here (listed as a part of this project) for any reasons, please let me know immediately and I will remove it!
 
+# TODO
+- add more games
+- create GUI sh script
 
 # CONTRIBUTE
 If you like to contribute to this project and you will find some nice retro game, please let me know on email below...
