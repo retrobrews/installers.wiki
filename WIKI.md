@@ -23,7 +23,7 @@ I've tried to contact all the developers to get the approval for storing the ROM
 
 # TODO
 - add more games
-- create universal GUI shell script
+- create universal (GUI?) shell script
 
 # CONTRIBUTE
 If you like to contribute to this project and you will find some nice retro game, please let me know on email below...
