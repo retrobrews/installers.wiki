@@ -19,11 +19,11 @@ If you see any of those games listed here as illegal (should not be the case, bu
 # LEGAL
 You are allowed to download the ROMs/archives, but you may not be allowed to sell them!!! All the games are the property of it's developers/owners. See attached txt file named equally for details/licence on particular game, or contact the owner directly.
 
-_All games listed as a part of this project have been approved by it's owner._
+_All games listed as a part of this project have been approved by it's owner as allowed to be shared here._
 
 # TODO
 - add more games
-- add license info to collections readme
+- add license info
 - create universal (GUI?) shell script
 
 # CONTRIBUTE
